@@ -8,7 +8,7 @@ on:
         default: "2"
       test_route_id:
         description: "Test route (blank = real NightRide filter)"
-        default: "2509_333"
+        default: ""
 
 jobs:
   poll:

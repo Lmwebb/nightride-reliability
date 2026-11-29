@@ -17,7 +17,7 @@ TEST_ROUTE_ID = os.environ.get("TEST_ROUTE_ID", "")
 def is_nightride(route_id):
 	# Analyses the route_id string, to determine if it's a night route.
 	route_part = route_id.split("_")[-1]
-	return route_part.startswith("N") and len(route_part) >= 2 and route_part[1].isdigit()
+	return "N" in route_part
 
 def keep(route_id):
 	# Run a check for a test route id otherwise runs is_nightride.
